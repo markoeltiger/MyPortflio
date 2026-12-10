@@ -32,7 +32,7 @@ kobweb {
 }
 
 kotlin {
-    configAsKobwebApplication("portfolio")
+    configAsKobwebApplication("kotfolio")
 
     sourceSets {
         val commonMain by getting {
