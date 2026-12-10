@@ -60,23 +60,25 @@ private fun ProjectCard(project: Project) {
                 .fontSize(1.05.cssRem)
                 .color(bright)
         )
-        Div(Modifier.fillMaxWidth().margin(top = 10.px).toAttrs()) {
-            SpanText(
-                text = project.blurb,
-                modifier = Modifier.fontSize(0.86.cssRem)
-                    .lineHeight(1.55)
-                    .color(dim)
-                    .fontFamily(Res.Fonts.DM_SANS)
-            )
+        Div(
+            Modifier.fillMaxWidth().margin(top = 10.px)
+                .fontSize(0.86.cssRem)
+                .lineHeight(1.4.cssRem)
+                .color(dim)
+                .fontFamily(Res.Fonts.DM_SANS)
+                .toAttrs()
+        ) {
+            SpanText(text = project.blurb, modifier = Modifier)
         }
-        Div(Modifier.fillMaxWidth().margin(top = 14.px).toAttrs()) {
-            SpanText(
-                text = project.stack,
-                modifier = Modifier.fontSize(0.74.cssRem)
-                    .fontWeight(FontWeight.Bold)
-                    .color(dim)
-                    .fontFamily(Res.Fonts.DM_SANS)
-            )
+        Div(
+            Modifier.fillMaxWidth().margin(top = 14.px)
+                .fontSize(0.74.cssRem)
+                .fontWeight(FontWeight.Bold)
+                .color(dim)
+                .fontFamily(Res.Fonts.DM_SANS)
+                .toAttrs()
+        ) {
+            SpanText(text = project.stack, modifier = Modifier)
         }
     }
 }

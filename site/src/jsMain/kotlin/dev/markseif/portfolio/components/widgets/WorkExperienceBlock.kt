@@ -90,7 +90,7 @@ fun WorkExperienceBlock(
                             SpanText(
                                 text = highlight,
                                 modifier = Modifier.fontSize(0.88.cssRem)
-                                    .lineHeight(1.5)
+                                    .lineHeight(1.35.cssRem)
                                     .color(dim)
                                     .fontFamily(Res.Fonts.DM_SANS)
                             )

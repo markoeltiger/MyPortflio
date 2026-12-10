@@ -39,7 +39,7 @@ fun About() {
                     SpanText(
                         text = paragraph,
                         modifier = Modifier.fontSize(1.02.cssRem)
-                            .lineHeight(1.65)
+                            .lineHeight(1.75.cssRem)
                             .color(if (isLight) Colors.Gray else Colors.DimGray)
                             .fontFamily(Res.Fonts.DM_SANS)
                     )

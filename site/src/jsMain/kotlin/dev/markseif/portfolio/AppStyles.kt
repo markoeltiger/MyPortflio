@@ -16,12 +16,20 @@ import com.varabyte.kobweb.silk.init.registerStyleBase
 import com.varabyte.kobweb.silk.theme.colors.palette.color
 import com.varabyte.kobweb.silk.theme.colors.palette.toPalette
 import com.varabyte.kobweb.silk.theme.modifyComponentStyleBase
+import com.varabyte.kobweb.compose.ui.styleModifier
 import org.jetbrains.compose.web.css.cssRem
 import org.jetbrains.compose.web.css.percent
 import org.jetbrains.compose.web.css.px
 
 @InitSilk
 fun initSiteStyles(ctx: InitSilkContext) {
+    // The nav header is fixed, so anchor jumps must stop below it instead of under it
+    ctx.stylesheet.registerStyleBase("html") {
+        Modifier.styleModifier {
+            property("scroll-padding-top", "5.5rem")
+        }
+    }
+
     ctx.stylesheet.registerStyleBase("body") {
         Modifier
             .fontFamily(

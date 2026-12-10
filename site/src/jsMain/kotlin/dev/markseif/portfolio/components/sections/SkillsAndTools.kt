@@ -67,14 +67,15 @@ private fun SkillGroupCard(group: SkillGroup) {
                 .fontSize(0.98.cssRem)
                 .color(bright)
         )
-        Div(Modifier.fillMaxWidth().margin(top = 8.px).toAttrs()) {
-            SpanText(
-                text = group.items,
-                modifier = Modifier.fontSize(0.86.cssRem)
-                    .lineHeight(1.55)
-                    .color(dim)
-                    .fontFamily(Res.Fonts.DM_SANS)
-            )
+        Div(
+            Modifier.fillMaxWidth().margin(top = 8.px)
+                .fontSize(0.86.cssRem)
+                .lineHeight(1.4.cssRem)
+                .color(dim)
+                .fontFamily(Res.Fonts.DM_SANS)
+                .toAttrs()
+        ) {
+            SpanText(text = group.items, modifier = Modifier)
         }
     }
 }
