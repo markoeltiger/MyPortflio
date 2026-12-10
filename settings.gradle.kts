@@ -6,6 +6,6 @@ pluginManagement {
     }
 }
 
-rootProject.name = "kotfolio"
+rootProject.name = "mark-seif-portfolio"
 
 include(":site")

@@ -8,13 +8,13 @@ plugins {
     alias(libs.plugins.kobwebx.markdown)
 }
 
-group = "com.binayshaw7777.kotfolio"
-version = "1.0-SNAPSHOT"
+group = "dev.markseif.portfolio"
+version = "1.0.0"
 
 kobweb {
     app {
         index {
-            description.set("Perform portfolio developed using Kobweb, a Kotlin CMP Framework")
+            description.set("Mark Seif - software engineer building Android and fintech software in Kotlin. Orange Cash, My Orange, Kotlin Foundation GSoC 2026.")
             head.add {
                 link(rel = "preconnect", href = "https://fonts.googleapis.com")
                 link(
@@ -25,15 +25,14 @@ kobweb {
                     href = "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100;0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900;0,9..40,1000;1,9..40,100;1,9..40,200;1,9..40,300;1,9..40,400;1,9..40,500;1,9..40,600;1,9..40,700;1,9..40,800;1,9..40,900;1,9..40,1000&family=Space+Grotesk:wght@300;400;500;600;700&family=Tauri&display=swap",
                     rel = "stylesheet"
                 )
+                link(rel = "icon", href = "/favicon.svg") { attributes["type"] = "image/svg+xml" }
             }
         }
     }
 }
 
 kotlin {
-    // This example is frontend only. However, for a fullstack app, you can uncomment the includeServer parameter
-    // and the `jvmMain` source set below.
-    configAsKobwebApplication("kotfolio" /*, includeServer = true*/)
+    configAsKobwebApplication("portfolio")
 
     sourceSets {
         val commonMain by getting {
@@ -47,18 +46,8 @@ kotlin {
                 implementation(compose.html.core)
                 implementation(libs.kobweb.core)
                 implementation(libs.kobweb.silk)
-                // This default template uses built-in SVG icons, but what's available is limited.
-                // Uncomment the following if you want access to a large set of font-awesome icons:
-                // implementation(libs.silk.icons.fa)
                 implementation(libs.kobwebx.markdown)
             }
         }
-
-        // Uncomment the following if you pass `includeServer = true` into the `configAsKobwebApplication` call.
-//        val jvmMain by getting {
-//            dependencies {
-//                compileOnly(libs.kobweb.api) // Provided by Kobweb backend at runtime
-//            }
-//        }
     }
 }
