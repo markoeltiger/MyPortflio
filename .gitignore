@@ -1,6 +1,5 @@
 .gradle/
 build/
-**/.kobweb/site/
 .idea/
 local.properties
 *.iml
